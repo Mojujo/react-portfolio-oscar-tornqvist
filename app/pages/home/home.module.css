@@ -1,0 +1,38 @@
+.centerHeader {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 20px 0 20px 0;
+}
+
+.centerHeader h1 {
+    font-size: 30px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.linkContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.linkContainer a {
+    font-size: 25px;
+}
+
+.listContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.listContainer h2 {
+    font-size: 25px;
+}
